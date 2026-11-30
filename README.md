@@ -19,7 +19,7 @@ Gosto de explorar novas tecnologias e aprimorar constantemente minhas habilidade
 ## Conquistas & Formações
 
 <ul>
-  <li><strong>Engenharia de Software (2º semestre)</strong> — FIAP</li>
+  <li><strong>Engenharia de Software (3º semestre)</strong> — FIAP</li>
 
   <li><strong>TCC premiado em terceiro lugar</strong> entre mais de 25 projetos</li>
 
